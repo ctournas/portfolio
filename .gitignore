@@ -1,6 +1,6 @@
 .vscode/
 *.db
 CLAUDE.md
-
+index_legacy.html
 # ignore case-variant accidental uploads
 [cC][lL][aA][uU][dD][eE].md
